@@ -47,3 +47,11 @@ Query menggunakan `INNER JOIN` untuk menyandingkan hasil setiap tahun. Karena it
 ## Sumber
 
 Materi final project SQL MySkill dan laporan kelompok **Analisis Performa Tokopaedi 2024**, bagian soal nomor 2 (slide 7-9).
+
+## Laporan Presentasi
+
+Proyek ini dikerjakan secara berkelompok sebagai bagian dari Final Project SQL MySkill.
+
+Dalam proyek ini, saya berkontribusi pada soal nomor 2, yaitu analisis volume penjualan per kategori tahun 2020–2024. Saya juga menjelaskan hasil analisis dan insight yang ditemukan saat presentasi kelompok.
+
+📄 [Lihat Laporan Final Project SQL](./PDF%20document%20%282%29.pdf)
