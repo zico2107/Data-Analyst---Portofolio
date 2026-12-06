@@ -51,3 +51,17 @@ Rekomendasi ini dapat menjadi bahan pertimbangan bagi bisnis sebelum mengambil k
 Dari final project ini, saya mendapat pengalaman dalam memahami permasalahan bisnis melalui data, membaca hasil analisis, dan menjelaskan insight serta rekomendasi saat presentasi.
 
 Proyek ini juga menjadi bagian dari proses belajar saya untuk mengembangkan kemampuan sebagai Data Analyst.
+
+## Laporan Presentasi
+
+Proyek ini merupakan bagian dari Final Project Python MySkill
+yang dikerjakan secara berkelompok.
+
+Dalam proyek ini, saya bertugas mempresentasikan Case 2,
+yaitu analisis penurunan penjualan produk tahun 2021–2022.
+
+Saya menjelaskan hasil analisis, insight yang ditemukan,
+serta rekomendasi untuk membantu evaluasi penjualan
+dan pengelolaan stok.
+
+📄 [Lihat Laporan Final Project Python](./Python_Final%20Project_Kelompok%20B1_fiks.pdf)
