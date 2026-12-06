@@ -65,3 +65,13 @@ Melalui proyek ini, saya mendapat pengalaman berdiskusi dalam tim mengenai pemil
 Saya juga semakin memahami bahwa dashboard bukan hanya tentang membuat grafik yang menarik, tetapi bagaimana menyajikan informasi yang relevan agar hasil analisis dapat digunakan untuk memahami kondisi bisnis.
 
 Proyek ini menjadi salah satu pengalaman belajar saya dalam mengembangkan pemahaman mengenai Data Visualization sebagai bagian dari proses belajar Data Analyst.
+
+## Laporan Final Project
+
+Proyek ini merupakan bagian dari Final Project Data Visualization MySkill yang dikerjakan secara berkelompok.
+
+Dalam proyek ini, saya ikut membantu diskusi kelompok untuk menentukan data yang sesuai dengan kebutuhan dashboard Looker Studio.
+
+Melalui proyek ini, saya belajar bahwa pemilihan data yang tepat sangat penting agar dashboard dapat menampilkan informasi yang relevan dan mudah dipahami.
+
+📄 [Lihat Laporan Final Project Data Visualization](./Data%20Visualization.pdf)
